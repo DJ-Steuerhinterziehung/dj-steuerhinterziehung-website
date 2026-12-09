@@ -1,155 +1,51 @@
-<!DOCTYPE html>
-<!--
-  Offizielle Website für DJ Steuerhinterziehung – Berlins Meister des Uptempos
-  Diese Seite ist bewusst suchmaschinenoptimiert (SEO) und enthält strukturierte
-  Daten (schema.org), damit Suchmaschinen und Chat‑Bots die Inhalte leicht
-  verstehen können. Geo‑Meta‑Tags und strukturierte Daten verweisen auf Berlin (Deutschland),
-  wo der Künstler lebt und auftritt.
--->
+<!doctype html>
 <html lang="de">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DJ Steuerhinterziehung – Berlins Meister des Uptempos | Offizielle Website</title>
-    <!-- Grundlegende Meta‑Tags für Suchmaschinen -->
-    <meta
-      name="description"
-      content="Offizielle Website von DJ Steuerhinterziehung (DJ SHZ). Berlins Meister des Uptempos vereint schnellen Gabber mit Meme‑Humor und energiegeladener Rave‑Performance. Entdecke seine Musik, seine Auftritte und buche ihn für dein Event."
-    />
-    <meta
-      name="keywords"
-      content="DJ Steuerhinterziehung, DJ SHZ, Uptempo, Gabber, Rave, Meme, Hardcore, Breakcore, Berlin, Booking, Musik, DJ in Berlin, Berlins Meister des Uptempos"
-    />
-    <meta name="author" content="DJ Steuerhinterziehung" />
-    <!-- Geo‑Tags, um eine geografische Zuordnung vorzunehmen -->
-    <meta name="geo.region" content="DE-BE" />
-    <meta name="geo.placename" content="Berlin, Deutschland" />
-    <meta name="geo.position" content="52.5200;13.4050" />
-    <meta name="ICBM" content="52.5200,13.4050" />
-    <!-- Open Graph (OG) Tags für Social‑Sharing und Chatbots -->
-    <meta property="og:title" content="DJ Steuerhinterziehung – Berlins Meister des Uptempos" />
-    <meta
-      property="og:description"
-      content="Entdecke den energiegeladenen Uptempo‑Sound von DJ Steuerhinterziehung (DJ SHZ) aus Berlin. Erfahre mehr über seinen Stil, seine Auftritte und wie du ihn buchen kannst."
-    />
-
-    <meta
-      property="og:url"
-      content="https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/"
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="de_DE" />
-    <!-- Schema.org strukturierte Daten als JSON‑LD -->
-    <script type="application/ld+json">
-      {
-        "@context": "http://schema.org",
-        "@type": "MusicGroup",
-        "name": "DJ Steuerhinterziehung",
-        "alternateName": "DJ SHZ",
-        "url": "https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/",
-        "genre": ["Uptempo", "Gabber", "Hardcore", "Meme"],
-        "member": {
-          "@type": "Person",
-          "name": "Georg",
-          "alternateName": "DJ Steuerhinterziehung"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Berlin",
-          "addressRegion": "Berlin",
-          "addressCountry": "DE"
-        },
-        "sameAs": [
-          "https://instagram.com/dj.steuerhinterziehung",
-          "https://soundcloud.com/djsteuerhinterziehung",
-          "https://www.tiktok.com/@dj.steuerhinterziehung",
-          "https://open.spotify.com/intl-de/track/5Bs8yczdmz0kasMwUvb9nk",
-          "https://de.ra.co/dj/djsteuerhinterziehung"
-        ]
-      }
-    </script>
-    <!-- Font Awesome für Social‑Media‑Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      integrity="sha512-dOURy9st9XZk3o2RrrmLTdpUXLCSD7q5l1m1X8VH5vHJzlGTeODZl1kz0Eukg/YmOBRbDdYKDV6y+OnP7UgOew=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <!-- Externe Schriftarten -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-    <!-- Eigene Styles -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
-      <nav>
-        <div class="logo">DJ SHZ</div>
-        <ul>
-          <li><a href="#about">Über mich</a></li>
-          <li><a href="#music">Musik</a></li>
-          <li><a href="#socials">Socials</a></li>
-          <li><a href="#contact">Kontakt</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-        </ul>
-        <div class="lang-switch">
-          <a href="index.html">DE</a> |
-          <a href="en.html">EN</a> |
-          <a href="nl.html">NL</a>
-        </div>
-      </nav>
-      <div class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <h1>DJ Steuerhinterziehung</h1>
-          <p>Berlins Meister des Uptempos – Uptempo · Gabber · Meme · Rave · Book me or stay sad!</p>
-          <a href="#contact" class="btn primary">Jetzt buchen</a>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <!-- Über mich Abschnitt -->
-      <section id="about">
-        <h2>Über mich</h2>
-        <p>
-          Hallo! Ich bin DJ Steuerhinterziehung (alias DJ SHZ). Mein echter
-          Name ist Georg, ich lebe in Berlin und produziere
-          energiegeladene Uptempo‑Tracks. Meine Spezialität ist ein
-          energiegeladener Uptempo‑Sound, der harte Gabber‑Beats mit absurden
-          Meme‑Samples kombiniert. Als leidenschaftlicher Raver und Produzent
-          bringe ich das Publikum regelmäßig ins Schwitzen und mixe Genres wie
-          Hardcore und Breakcore zu einem einzigartigen Erlebnis. Dank dieser
-          Mischung werde ich auch gern als „Berlins Meister des Uptempos"
-          bezeichnet.
-        </p>
-        <p>
-          Meine Kickdrums und ich haben AD(H)D – und das hört man! Meine Sets
-          bewegen sich zwischen 175 und 220 BPM und sind gespickt mit Humor,
-          Ironie und politischen Spitzen. Ob Club, Festival oder private
-          Veranstaltung: Book me or stay sad!
-        </p>
-      </section>
-
-      <!-- Vergangene Gigs Abschnitt -->
-      <section id="gigs">
-        <h2>Vergangene Gigs ୧(＾ 〰 ＾)୨</h2>
-        <p>
-          DJ Steuerhinterziehung stand bereits bei zahlreichen Events hinter
-          den Decks – vom Berliner Untergrund bis hin zu deutschlandweiten
-          Festivals. Hier findest du eine Auswahl seiner letzten Auftritte:
-        </p>
-        <ul class="gig-list">
-          <li><strong>23.08.2025:</strong> ://about blank Berlin – B2B DJ Atzenmietze für DUALISM</li>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Steuerhinterziehung (DJ SHZ) · Offizielle Künstlerwebsite</title>
+<meta name="description" content="DJ Steuerhinterziehung aus Berlin: Uptempo, Hardtekk, Gabber und Meme-Edits. Musik, Auftritte, originale GIFs und Booking.">
+<meta name="theme-color" content="#efeddf">
+<link rel="canonical" href="https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DJ Steuerhinterziehung · SHZ Berlin">
+<meta property="og:description" content="Uptempo, Hardtekk und Gabber aus Berlin. Musik, Auftritte, GIFs und Booking.">
+<meta property="og:image" content="https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/hero_new_small.jpg">
+<meta property="og:url" content="https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"DJ Steuerhinterziehung","alternateName":"DJ SHZ","url":"https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/","image":"https://dj-steuerhinterziehung.github.io/dj-steuerhinterziehung-website/hero_new_small.jpg","genre":["Uptempo Hardcore","Hardtekk","Gabber"],"sameAs":["https://soundcloud.com/djsteuerhinterziehung","https://open.spotify.com/artist/3aQkUO3rOOaIFOnykOyEtA","https://www.instagram.com/dj.steuerhinterziehung/","https://de.ra.co/dj/djsteuerhinterziehung","https://giphy.com/channel/djsteuerhinterziehung"]}
+</script>
+<style>
+:root{color-scheme:light;--paper:#efeddf;--ink:#191810;--pink:#fa80a6;--line:#777266;--max:66rem;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}body{margin:0}a{color:inherit;text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:2px solid #8a1646;outline-offset:4px}a:hover{background:var(--pink);color:var(--ink)}.wrap{width:min(calc(100% - 2rem),var(--max));margin-inline:auto}
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem 1rem;margin-top:1rem;padding:.65rem 0;border-block:1px solid var(--ink)}.top nav{display:flex;gap:.1rem .75rem;flex-wrap:wrap}.top a{display:inline-block;padding:.18rem .1rem}.mono,.tag,h2,.links,.card-title,dt,footer{font-family:var(--mono)}.mono,.tag{font-weight:780}.tag{letter-spacing:.065em;text-transform:uppercase;font-size:.875rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,3rem);padding:clamp(1.7rem,5vw,4rem) 0}
+h1{font-family:Impact,"Arial Black",system-ui,sans-serif;font-weight:1000;font-size:clamp(3rem,7.8vw,7.5rem);line-height:.86;letter-spacing:-.08em;text-transform:uppercase;margin:.48rem 0 1.15rem;overflow-wrap:anywhere}h1 span{display:block}h1 .dj{font:900 clamp(1.2rem,4vw,2.1rem)/1 var(--mono);letter-spacing:.08em;margin-bottom:.32em}
+.lead{font-size:clamp(1rem,2vw,1.2rem);font-weight:720;max-width:31ch;margin:0 0 1.15rem}.button{display:inline-block;background:var(--pink);color:var(--ink);border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:.52rem .7rem;font-weight:780;text-decoration:none}.button:hover{background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--pink)}.actions{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.portrait{margin:0;position:relative;background:var(--ink);border:1px solid var(--ink);box-shadow:6px 6px 0 var(--pink);max-width:31rem;width:100%;justify-self:end}.portrait img{display:block;width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:center 42%;filter:grayscale(100%) contrast(1.15)}.portrait figcaption{color:var(--paper);border-top:1px solid var(--paper);padding:.35rem .65rem;font-size:.875rem}
+.tear{height:.43rem;border:0;margin:0;background:repeating-linear-gradient(105deg,var(--ink) 0 2px,transparent 2px 6px)}
+section{padding:1.55rem 0;border-bottom:1px solid var(--ink);scroll-margin-top:1rem}h2{font-size:clamp(1.1rem,2vw,1.45rem);text-transform:uppercase;margin:0 0 .65rem;letter-spacing:.04em}
+section p{max-width:70ch;margin:.4rem 0 .9rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.feature{display:block;background:var(--ink);color:var(--paper);padding:.9rem 1rem;text-decoration:none;border:1px solid var(--ink)}.feature .tag{color:#ffa9c3}.feature:hover .tag{color:inherit}.card-title{display:block;font-weight:790;margin:.2rem 0}.links{display:flex;gap:.55rem 1rem;flex-wrap:wrap;margin:.8rem 0 0;font-weight:720}.links a{padding:.12rem 0}
+.gig-list{list-style:none;padding:0;margin:.65rem 0}.gig-list li{border-top:1px solid var(--line);padding:.47rem 0}.gig-list strong{font-family:var(--mono)}summary{cursor:pointer;font-weight:780}details{margin:.75rem 0}.contact{overflow-wrap:anywhere}footer{padding:1rem 0 2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.65rem;font-size:.875rem}
+@media(max-width:640px){.hero,.grid{grid-template-columns:1fr}.portrait{justify-self:start;max-width:21rem}.portrait img{aspect-ratio:4/3;object-position:center 36%}h1{font-size:clamp(2.55rem,10vw,4.7rem)}}@media(max-width:350px){.wrap{width:calc(100% - 1.35rem)}h1{font-size:9.9vw}}@media(prefers-reduced-motion:no-preference){.portrait{animation:stamp-in .34s cubic-bezier(.2,.8,.2,1) both}@keyframes stamp-in{from{transform:translateY(.45rem) rotate(-1deg);opacity:.7}to{transform:none;opacity:1}}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+<div class="top"><div class="mono">SHZ / BERLIN</div><nav aria-label="Hauptnavigation"><a href="#about">Bio</a><a href="#music">Musik</a><a href="#gigs">Gigs</a><a href="#stickers">GIFs</a><a href="#contact">Booking</a></nav></div>
+<div class="hero"><div><p class="tag">Offizielle Künstlerwebsite</p><h1><span class="dj">DJ</span><span>Steuer&shy;hinterziehung</span></h1><p class="lead">Uptempo, Hardtekk und Gabber aus Berlin. Zu schnell fürs Finanzamt.</p><div class="actions"><a class="button" href="#music">Musik hören</a><a href="bio/">Alle Links &amp; neuer Release</a></div></div>
+<figure class="portrait"><img src="hero_new_small.jpg" width="362" height="483" alt="DJ Steuerhinterziehung mit schwarzer Rave-Brille"><figcaption class="mono">DJ SHZ / Berlin</figcaption></figure></div>
+</header><hr class="tear">
+<main>
+<section id="about"><h2>Wer ist SHZ?</h2><p>Ich bin DJ Steuerhinterziehung, DJ und Produzent aus Berlin. Meine Tracks und Edits verbinden harte Kicks mit absurden Vocal-Samples und Berliner Alltagsmemes. Aus einem Wasserspender in der Kopenhagener Straße wurde so ein Uptempo-Track. Aus den Edits entstehen auch GIFs und Sticker.</p></section>
+<section id="music"><h2>Musik &amp; Releases</h2><div class="grid">
+<a class="feature" href="bio/"><span class="tag">Release-Links</span><span class="card-title">Aktueller Track &amp; Pre-Save</span><span>Der jeweils aktuelle Release steht in der DJ-Bio.</span></a>
+<a class="feature" href="https://soundcloud.com/djsteuerhinterziehung/tracks"><span class="tag">SoundCloud</span><span class="card-title">Tracks &amp; Edits</span><span>Von Hardtekk Hirte bis Zaagtrap.</span></a>
+</div><div class="links"><a href="https://open.spotify.com/artist/3aQkUO3rOOaIFOnykOyEtA">Spotify</a><a href="https://soundcloud.com/djsteuerhinterziehung">SoundCloud</a></div></section>
+<section id="gigs"><h2>Live / Archiv</h2><p>Aus dem bisherigen Auftrittsarchiv:</p><ul class="gig-list">          <li><strong>23.08.2025:</strong> ://about blank Berlin – B2B DJ Atzenmietze für DUALISM</li>
           <li><strong>09.08.2025:</strong> Lokschuppen Berlin – B2B DJ Atzenmietze für HAKKE BERLIN × HARDCODE × WIXAPOL</li>
           <li><strong>05.07.2025:</strong> OpenAir Friedrichshainpark – B2B DJ Atzenmietze für Tinnitus</li>
-          <li><strong>05.07.2025:</strong> Mellowpark Berlin – B2B DJ Atzenmietze für HakkeBerlin × Pieps × Syndikaet</li>
-          <li><strong>13.06.2025:</strong> ://about blank Berlin – B2B DJ Atzenmietze für lowkeystars</li>
+          <li><strong>05.07.2025:</strong> Mellowpark Berlin – B2B DJ Atzenmietze für HakkeBerlin × Pieps × Syndikaet</li></ul><details><summary>Weitere Auftritte</summary><ul class="gig-list">          <li><strong>13.06.2025:</strong> ://about blank Berlin – B2B DJ Atzenmietze für lowkeystars</li>
           <li><strong>30.05.2025:</strong> Haus33 Nürnberg – HardcoreHeaven</li>
           <li><strong>01.05.2025:</strong> Openair Flakturm – Formel 4/4 × NogravityBerlin</li>
           <li><strong>05.04.2025:</strong> Livestream – Formel 4/4 × gb2r</li>
@@ -163,163 +59,10 @@
           <li><strong>12.04.2024:</strong> Haus33 Nürnberg – HardcoreHeaven</li>
           <li><strong>29.03.2024:</strong> Bunker Rave – B2B YËDM</li>
           <li><strong>09.02.2024:</strong> Lokschuppen Berlin – HakkeBerlin</li>
-          <li><strong>13.01.2024:</strong> Haus33 Nürnberg – Ciao!inc</li>
-        </ul>
-        <p class="ra-link">
-          Eine vollständige Liste seiner vergangenen Auftritte findest du auf
-          seiner
-          <a
-            href="https://de.ra.co/dj/djsteuerhinterziehung/past-events"
-            target="_blank"
-            rel="nofollow"
-            >Resident Advisor‑Profilseite</a
-          >.
-        </p>
-      </section>
-
-      <!-- Musik Abschnitt -->
-      <section id="music">
-        <h2>Musik &amp; Releases</h2>
-        <p>
-          Auf Spotify, SoundCloud und anderen Plattformen findest du meine
-          aktuellen Veröffentlichungen. Hör rein, teile die Tracks und lass
-          mich wissen, welche Songs dir am besten gefallen.
-        </p>
-        <div class="music-embeds">
-          <!-- Spotify‑Embed: Aktueller Track -->
-          <iframe
-            style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/5Bs8yczdmz0kasMwUvb9nk?utm_source=generator"
-            width="100%"
-            height="152"
-            frameborder="0"
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy"
-          ></iframe>
-          <!-- Link zu SoundCloud‑Profil -->
-          <p class="soundcloud-link">
-            <a
-              href="https://soundcloud.com/djsteuerhinterziehung"
-              target="_blank"
-              rel="nofollow"
-              >Meine Sets auf SoundCloud anhören</a
-            >
-          </p>
-        </div>
-      </section>
-
-      <!-- Social Media Abschnitt -->
-      <section id="socials">
-        <h2>Folge mir</h2>
-        <p>
-          Bleib auf dem Laufenden und folge mir auf meinen Social‑Media‑Kanälen.
-          Dort poste ich neue Tracks, Ankündigungen und jede Menge
-          Memes.
-        </p>
-        <div class="social-links">
-          <!-- Instagram -->
-          <a
-            href="https://instagram.com/dj.steuerhinterziehung"
-            target="_blank"
-            aria-label="Instagram"
-          >
-            <i class="fab fa-instagram"></i>
-          </a>
-          <!-- SoundCloud -->
-          <a
-            href="https://soundcloud.com/djsteuerhinterziehung"
-            target="_blank"
-            aria-label="SoundCloud"
-          >
-            <i class="fab fa-soundcloud"></i>
-          </a>
-          <!-- TikTok -->
-          <a
-            href="https://www.tiktok.com/@dj.steuerhinterziehung"
-            target="_blank"
-            aria-label="TikTok"
-          >
-            <i class="fab fa-tiktok"></i>
-          </a>
-          <!-- Spotify track link -->
-          <a
-            href="https://open.spotify.com/intl-de/track/5Bs8yczdmz0kasMwUvb9nk"
-            target="_blank"
-            aria-label="Spotify"
-          >
-            <i class="fab fa-spotify"></i>
-          </a>
-        </div>
-      </section>
-
-      <!-- FAQ Abschnitt -->
-      <section id="faq">
-        <h2>FAQ</h2>
-        <dl class="faq">
-          <dt>Warum sollte ich DJ Steuerhinterziehung buchen?</dt>
-          <dd>
-            Mit meiner energiegeladenen Mischung aus Uptempo, Gabber und
-            Meme‑Samples bringe ich jede Veranstaltung zum Beben – egal ob
-            Festival, Club oder privates Event.
-          </dd>
-          <dt>Welche Musikstile spielst du?</dt>
-          <dd>
-            Ich spiele ausschließlich extremen Uptempo – meine Sets bestehen aus
-            harten, noisigen Kickdrums und Störgeräuschen. Zu meinen
-            Lieblingsgenres zählen Uptempo, Gabber, Hardcore und Breakcore.
-            Es ist sogar wissenschaftlich erwiesen, dass Entspannung zu
-            Störgeräuschen positive Gesundheitseffekte wie Stressreduktion
-            mit sich bringen kann.
-          </dd>
-          <dt>Bietest du auch Auftritte für private Veranstaltungen an?</dt>
-          <dd>
-            Ja! Ob Geburtstag, Hochzeit oder Firmenfeier – ich passe mein Set
-            auf eure Wünsche an und sorge für unvergessliche Momente.
-          </dd>
-          <dt>Gibt es Merch?</dt>
-          <dd>
-            Ja! Schau dir einfach mein Instagram‑Highlight „Merch“ an und schreib mir, wenn du interessiert bist.
-          </dd>
-        </dl>
-      </section>
-
-      <!-- Kontakt Abschnitt -->
-      <section id="contact">
-        <h2>Kontakt &amp; Booking</h2>
-        <p>
-          Du möchtest mich für dein Event buchen oder hast eine Frage? Sende mir
-          gerne eine Nachricht über das folgende Formular. Die Nachrichten
-          erreichen mich direkt unter meiner Booking‑Adresse
-          <a href="mailto:djsteuerhinterziehung@turboprinz.de">djsteuerhinterziehung@turboprinz.de</a>.
-        </p>
-        <form
-          action="mailto:djsteuerhinterziehung@turboprinz.de"
-          method="post"
-          enctype="text/plain"
-        >
-          <input type="text" name="Name" placeholder="Dein Name" required />
-          <input
-            type="email"
-            name="Email"
-            placeholder="Deine E‑Mail"
-            required
-          />
-          <textarea
-            name="Nachricht"
-            placeholder="Nachricht"
-            rows="5"
-            required
-          ></textarea>
-          <input type="submit" value="Nachricht senden" />
-        </form>
-      </section>
-    </main>
-
-    <footer>
-      <p>&copy; 2025 DJ Steuerhinterziehung. Alle Rechte vorbehalten.</p>
-    </footer>
-
-    <!-- Eigenes Script zur Navigation und kleinen Interaktionen -->
-    <script src="script.js"></script>
-  </body>
-</html>
+          <li><strong>13.01.2024:</strong> Haus33 Nürnberg – Ciao!inc</li></ul></details><div class="links"><a href="https://de.ra.co/dj/djsteuerhinterziehung/past-events">Resident Advisor · Vergangene Events</a></div></section>
+<section id="stickers"><h2>GIFs &amp; Sticker</h2><p>Auf meinem GIPHY-Kanal findest du originale Wasserspender-Loops und animierte SHZ-Merch-Sticker. Die GIFs sind dort öffentlich; die Freischaltung für die Instagram-Stickersuche steht noch aus.</p><div class="links"><a href="https://giphy.com/channel/djsteuerhinterziehung">GIPHY · @djsteuerhinterziehung</a></div></section>
+<section id="socials"><h2>Socials &amp; Extras</h2><div class="links"><a href="https://www.instagram.com/dj.steuerhinterziehung/">Instagram</a><a href="https://www.tiktok.com/@djsteuerhinterziehung">TikTok</a><a href="https://dj-steuerhinterziehung.github.io/dj-shz-jump-run/">T-Pose Turbo spielen</a><a href="bio/#extras">Stickerpack &amp; weitere Links</a></div></section>
+<section id="faq"><h2>FAQ</h2><dl><dt>Wie klingt ein SHZ-Set?</dt><dd>Uptempo, Hardtekk und Gabber mit verzerrten Kicks und Meme-Edits.</dd><dt>Wo finde ich Merch?</dt><dd>Im Merch-Highlight auf <a href="https://www.instagram.com/dj.steuerhinterziehung/">Instagram</a>.</dd></dl></section>
+<section id="contact"><h2>Booking &amp; Kontakt</h2><p>Für Bookings bitte Datum, Stadt und Veranstaltung dazuschreiben.</p><div class="links contact"><a href="mailto:djsteuerhinterziehung@turboprinz.de">djsteuerhinterziehung@turboprinz.de</a></div></section>
+</main><footer><span>DJ STEUERHINTERZIEHUNG / BERLIN</span><span><a href="en.html" lang="en">English</a> · <a href="nl.html" lang="nl">Nederlands</a></span></footer>
+</div></body></html>
